@@ -29,7 +29,12 @@ Claude を開き直すと使える。Claude に「上の2行を実行して」�
 
 ## 使い方
 
-Claude に「FIKA のフォーマットで〇〇の資料を作って」と頼む。並べ方の希望（「左に地図、右に表」など）が
+Claude に「fika-deck skill を使って、〇〇の資料を作って」と頼む。
+
+**skill の名前を必ず言う。** crossborders-deck など他の資料用 skill も入れていると、名前を言わない場合に
+そちらの書式で作られることがある。CROSSBORDERS の資料は「crossborders-deck skill を使って」と頼む。
+
+並べ方の希望（「左に地図、右に表」など）が
 あればそのまま伝える。指定がなければ Claude が内容に合わせて決める。
 
 Claude を使わずに手作業で作る人は `assets/FIKA_deckテンプレート.pptx` を使う。
