@@ -1,0 +1,13 @@
+{
+  "name": "fika-deck-skill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Claude Code skill: FIKA brand .pptx decks",
+  "scripts": {
+    "template": "node scripts/build-template.js"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "pptxgenjs": "^3.12.0"
+  }
+}
